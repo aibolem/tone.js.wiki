@@ -1,6 +1,8 @@
-[Welcome to the Midi wiki!](https://github.com/aibolem/Midi/wiki/Home)
+[Welcome to the tone.js wiki!](https://github.com/aibolem/tone.js/wiki/Home)
 
-https://aibolem.github.io/Midi/index.html
+JSON b 🅱 
+
+aibolem.github.io/tone.js/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ab0383e8-8119-4ac6-b997-521c088db5b4" />
 
