@@ -1,5 +1,7 @@
 [Welcome to the tone.js wiki!](https://github.com/aibolem/tone.js/wiki/Home)
 
+https://bankn8iicsap.fandom.com/sv/wiki/Main_Page
+
 JSON b 🅱 
 
 aibolem.github.io/tone.js/index.html
