@@ -1,6 +1,6 @@
 [Welcome to the tone.js wiki!](https://github.com/aibolem/tone.js/wiki/Home)
 
-midi to json by tone.js
+midi_to_json_by_tone.js
 
 https://bankn8iicsap.fandom.com/sv/wiki/Main_Page
 
