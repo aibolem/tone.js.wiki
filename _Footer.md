@@ -14,7 +14,7 @@ _ კარგად მახსოვს ზვერიცარიაში 
 
 <img width="174" height="58" alt="image" src="https://github.com/user-attachments/assets/2c84c80e-2317-4219-b9ca-fcf3fe679c5a" />
 
-Affillaტიას დეფილაცია (d'epilacia? :) მოჰყვებაო?
+Affillaტიას დეფილაცია (d'epilacia? :) მოჰყვებაო? (რას ლაპარიკობს ასოთა მბრძანებელი და ჩქიმი კარგი დაქალი მადანა? дакали не пишите, и вообще имейте уважение к предкам и учите ГРиЗуни От ГПи ЗоовЭт и Вунидваерситьии вырожаясь акцентом ФранчиR)
 
 [<img width="929" height="453" alt="image" src="https://github.com/user-attachments/assets/d4537e4d-a41c-4dca-80bd-fa7d3a946288" />
 ](https://web.archive.org/web/20011128091257/http://www.appspot.com/robots.txt)
