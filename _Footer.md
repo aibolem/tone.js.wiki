@@ -1,0 +1,10 @@
+https://midi-to-json.appspot.com/
+
+_ კარგად მახსოვს ზვერიცარიაში პირველი გუგლის elgoog (ЭЛgоогА, ზოგადად ფიზიკა ქიმიის სიმბოლოები, აღნიშნული ენერგიებისა და ნივთიერებეის თვისებების გამომხატველია და ითარგმნება იёოხ ...) მერცხალი, THC ლეგალური დაგემოვნების დროს 
+[<img width="48" height="36" alt="image" src="https://github.com/user-attachments/assets/fedc4560-b538-4c80-aa3f-7ed469eded29" />
+](https://high-creek.ch/content/25-magasin-bienne ) hälsa 💋 MONICA BEYLER av mig. სხვათა შორის "ნიკო ძიას" "ნიკო ძია" (ნიჹოზია?) განასახიერებდა ზვერიცარიის დერუეტატი, როდესაც THC დაუშვეს. მან რარლამონეტის სხდომაზე წარმოადგინა მეცნიერული დასკვნა 1 ბოთლი ბიერ вier (ლუდი = люди = ხალხი?) და 1 ჯოინტის თანაფარდობა ... 
+
+ი. ღილიფოლაქია
+
+[<img width="929" height="453" alt="image" src="https://github.com/user-attachments/assets/d4537e4d-a41c-4dca-80bd-fa7d3a946288" />
+](https://web.archive.org/web/20011128091257/http://www.appspot.com/robots.txt)
