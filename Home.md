@@ -2,7 +2,9 @@
 
 midi_to_json_by_tone.js
 
-https://bankn8iicsap.fandom.com/sv/wiki/Main_Page
+https://community.fandom.com/wiki/Message_Wall:Cardiffelectric
+
+<!--https://bankn8iicsap.fandom.com/sv/wiki/Main_Page-->
 
 JSON b 🅱 
 
